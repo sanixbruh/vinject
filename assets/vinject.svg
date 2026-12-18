@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a6b55"/>
+      <stop offset="100%" stop-color="#1a2f45"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ff0c8"/>
+      <stop offset="100%" stop-color="#4cc48a"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="56" fill="url(#bg)"/>
+  <rect x="16" y="16" width="224" height="224" rx="56" fill="none" stroke="#6fdca8" stroke-opacity="0.25" stroke-width="3"/>
+  <!-- syringe / injector stylized -->
+  <g transform="translate(128 128) rotate(-45) translate(-128 -128)">
+    <rect x="108" y="52" width="40" height="110" rx="8" fill="url(#accent)"/>
+    <rect x="118" y="62" width="8" height="70" rx="4" fill="#1a3a2e" fill-opacity="0.25"/>
+    <rect x="100" y="158" width="56" height="14" rx="4" fill="#d7f5e8"/>
+    <rect x="116" y="172" width="24" height="18" rx="3" fill="#d7f5e8"/>
+    <rect x="125" y="190" width="6" height="34" rx="2" fill="#eafff5"/>
+    <rect x="100" y="44" width="56" height="12" rx="4" fill="#d7f5e8"/>
+    <rect x="122" y="28" width="12" height="20" rx="3" fill="#d7f5e8"/>
+  </g>
+  <!-- dll tag -->
+  <g>
+    <rect x="44" y="150" width="72" height="38" rx="10" fill="#12161d" fill-opacity="0.55" stroke="#9ff0c8" stroke-opacity="0.6" stroke-width="2"/>
+    <text x="80" y="176" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#cffff0" text-anchor="middle">DLL</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+[package]
+name = "vinject"
+version = "0.1.0"
+edition = "2021"
+description = "A sleek DLL injector for Wine/Proton Windows processes"
+license = "MIT"
+authors = ["vinject contributors"]
+
+[dependencies]
+eframe = { version = "0.27", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+egui = "0.27"
+rfd = "0.14"
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "5"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+codegen-units = 1

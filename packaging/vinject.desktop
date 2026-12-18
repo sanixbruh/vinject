@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=vinject
+Comment=DLL injector for Wine/Proton Windows processes
+Exec=vinject
+Icon=vinject
+Terminal=false
+Categories=Utility;Game;
+Keywords=wine;proton;dll;injector;
